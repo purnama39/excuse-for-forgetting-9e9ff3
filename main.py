@@ -4,7 +4,7 @@ import os
 
 LINE = (
     "Sorry — I saw your text, said \"I'll reply after this episode,\" and that show "
-    "has since been renewed for four more seasons, all better written than my reply.",
+    "has since been renewed for four more seasons, all better written than my reply."
 )
 
 
